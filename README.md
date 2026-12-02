@@ -78,5 +78,5 @@ Design a centralized schema factory and 72-hour rollout plan.
 | [web-product-premortem](https://github.com/andrewzhigun-alt/web-product-premortem) | Pre-launch risk audit across SEO, UX, paywall, performance & billing | Live |
 | [multilocale-pseo-architect](https://github.com/andrewzhigun-alt/multilocale-pseo-architect) | Multi-locale pSEO, 301 anti-cannibalization, `hreflang` & zero-orphan crawl | Live |
 | **rich-snippets-jsonld-scaler** | Scaling localized `Product` JSON-LD with EUR/USD offers & cluster reviews | **Current** |
-| `local-market-competitor-benchmark` | Country-level competitor & keyword cluster research before locale launch | Planned |
+| [local-market-competitor-benchmark](https://github.com/andrewzhigun-alt/local-market-competitor-benchmark) | Country-level competitor & keyword cluster research before locale launch | Live |
 | `utility-saas-cro-auditor` | Above-the-fold dropzone UX, pricing alignment & conversion optimization | Planned |
