@@ -79,4 +79,4 @@ Design a centralized schema factory and 72-hour rollout plan.
 | [multilocale-pseo-architect](https://github.com/andrewzhigun-alt/multilocale-pseo-architect) | Multi-locale pSEO, 301 anti-cannibalization, `hreflang` & zero-orphan crawl | Live |
 | **rich-snippets-jsonld-scaler** | Scaling localized `Product` JSON-LD with EUR/USD offers & cluster reviews | **Current** |
 | [local-market-competitor-benchmark](https://github.com/andrewzhigun-alt/local-market-competitor-benchmark) | Country-level competitor & keyword cluster research before locale launch | Live |
-| `utility-saas-cro-auditor` | Above-the-fold dropzone UX, pricing alignment & conversion optimization | Planned |
+| [utility-saas-cro-auditor](https://github.com/andrewzhigun-alt/utility-saas-cro-auditor) | Above-the-fold dropzone UX, pricing alignment & conversion optimization | Live |
